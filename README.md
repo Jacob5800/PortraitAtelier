@@ -1,3 +1,12 @@
+> [!IMPORTANT]
+> **This plugin has moved.** The canonical source and releases are now in [Jacob5800's consolidated Dalamud plugins](https://github.com/Jacob5800/DalamudPlugins/tree/main/plugins/PortraitAtelier). New development and updates happen there.
+>
+> To receive future updates, add the shared Dalamud feed in XIVLauncher/Dalamud Settings → Experimental → Custom Plugin Repositories:
+> `https://raw.githubusercontent.com/Jacob5800/DalamudPlugins/main/repo.json`
+> Once switched, remove this standalone repository's feed URL. Keep this repository as a historical copy only.
+
+---
+
 # Portrait Atelier
 
 Portrait Atelier creates portrait variations using lighting, framing, unlocked poses and expressions, and owned backgrounds, frames and decorations. Two switches let you keep the current character pose/expression or banner design.
@@ -39,7 +48,7 @@ Run the standalone data checks with `dotnet run --project checks/PortraitAtelier
 
 Add this custom repository URL in Dalamud's Experimental settings:
 
-`https://raw.githubusercontent.com/Jacob5800/PortraitAtelier/main/repo.json`
+`https://raw.githubusercontent.com/Jacob5800/DalamudPlugins/main/repo.json`
 
 Then install **Portrait Atelier** through the plugin installer. The feed points to the latest published release.
 
